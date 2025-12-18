@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caixa Eletrônico</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>Caixa Eletrônico - 24 Horas</h1>
+            <div class="display-saldo">
+                <span>SALDO:</span>
+                <span id="valor-saldo">R$ 0,00</span>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <section class="caixa-operacoes">
+                <div class="inputs">
+                    <label for="valorDeposito">Depósito:</label>
+                    <input type="number" id="valorDeposito" placeholder="EX: 100,00 R$">
+                    <label for="valorSaque">Saque:</label>
+                    <input type="number" id="valorSaque" placeholder="EX: 50,00 R$">
+                </div>
+                <div class="botoes">
+                    <button onclick="caixaEletronico.depositar()" id="btn-depositar">Depositar</button>
+                    <button onclick="caixaEletronico.sacar()" id="btn-sacar">Sacar</button>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="conteudo-footer">
+                <p>&copy; 2025 - Caixa Eletrônico / Exercício (POO)</p>
+                <nav class="footer-nav">
+                    <a href="#">Github</a>
+                    <a href="#">Linkedin</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+    <script src="scripts/script.js"></script>
+</body>
+</html>
